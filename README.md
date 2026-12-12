@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 
 # University Microservices Kafka
 
@@ -64,3 +65,7 @@ Université Abdelmalek Essaâdi
 ## Année universitaire
 
 2026–2027
+=======
+# university-microservices-kafka
+Secure university management system using Spring Boot, Kafka, OAuth2 and JWT.
+>>>>>>> 7dd387ab31f956890c25bff36fd7ad8286ddc02c
